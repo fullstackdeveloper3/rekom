@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REKOM - SELL USED GOODS</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+
+    <header class="navbar" id="navbar">
+        <div class="logo">
+            <h1>REKOM</h1>
+        </div>
+        <nav>
+            <button onclick="showPage('home')" class="nav-btn active-btn">الرئيسية</button>
+            <button onclick="showPage('products')" class="nav-btn">المنتجات</button>
+            <button onclick="showPage('about')" class="nav-btn">عن ريكوم</button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="page-section active">
+            <div class="hero">
+                <div class="hero-glow"></div>
+                <h2 class="hero-title" dir="ltr">SELL USED GOODS</h2>
+                <p class="hero-subtitle">لبيع الاشياء المستعملة و الاعمال اليدوية و المنتجات المميزة</p>
+                <p class="hero-desc" dir="ltr">Discover premium imported items at great prices. Curated specifically for you.</p>
+                <button class="cta-button" onclick="showPage('products')">تسوق الآن</button>
+            </div>
+        </section>
+
+        <section id="products" class="page-section">
+            <div class="section-header" dir="ltr">
+                <h2>Our Inventory</h2>
+                <p>Browse our latest arrivals from China.</p>
+            </div>
+            
+            <div class="category-filters">
+                <button class="filter-btn active-filter" onclick="filterCategory('All')">الكل (All)</button>
+                <button class="filter-btn" onclick="filterCategory('Swords')">السيوف (Swords)</button>
+                <button class="filter-btn" onclick="filterCategory('Toys')">العاب (Toys)</button>
+            </div>
+
+            <div class="search-wrapper">
+                <input type="text" id="searchBar" placeholder="البحث عن المنتجات... (Search for products)">
+            </div>
+
+            <div class="product-grid" id="productGrid">
+                </div>
+        </section>
+
+        <section id="about" class="page-section">
+            <div class="about-container">
+                <h2 dir="ltr">About REKOM</h2>
+                <p>ريكوم هو متجرك الأول للحصول على أفضل المنتجات المستوردة والأغراض المستعملة بجودة عالية وأسعار منافسة.</p>
+                <div class="social-links">
+                    <p>تواصل معنا عبر انستغرام لمتابعة أحدث المنتجات والطلب المباشر!</p>
+                    <a href="https://www.instagram.com/rekom.store" target="_blank" class="instagram-link" dir="ltr">
+                        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="ig-icon"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                        @rekom.store
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer dir="ltr">
+        <p>&copy; 2026 REKOM. All rights reserved.</p>
+    </footer>
+
+    <script src="javascript/script.js"></script>
+</body>
+</html>
